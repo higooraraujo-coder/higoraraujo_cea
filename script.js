@@ -7,11 +7,11 @@ document.addEventListener("DOMContentLoaded", function() {
 
     // Textos para o efeito, baseados no currículo
     const textArray = [
-        "Especialista em Investimentos (CEA)",
+        "Analista Administrativo",
         "Administrador",
-        "Foco em Recuperação de Crédito",
-        "Agente de Negócios",
-        "+10 Anos no Setor Financeiro"
+        "Analista Financeiro",
+        "+10 Anos no Setor Financeiro",
+        "Certificação ANBIMA de Especialista em Investimentos (CEA)"
     ];
 
     // Variáveis de controle
